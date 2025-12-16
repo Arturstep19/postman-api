@@ -1,0 +1,112 @@
+{
+	"info": {
+		"_postman_id": "6adc092f-2c9c-48dd-a5b0-3a1ef18c4a5d",
+		"name": "kata api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50839503",
+		"_collection_link": "https://stepanyan-artur-1-7960732.postman.co/workspace/stepanyan-artur-1's-Workspace~d45e21b8-1e94-4070-84c2-3d8a83982e73/collection/50839503-6adc092f-2c9c-48dd-a5b0-3a1ef18c4a5d?action=share&source=collection_link&creator=50839503"
+	},
+	"item": [
+		{
+			"name": "http://94.198.50.185:8031/api/users/registration",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"login\": \"stepanyan.artur.1@mail.ru\",\r\n  \"password\": \"your_password_123\",\r\n  \"surname\": \"Stepanyan\",\r\n  \"name\": \"Artur\",\r\n  \"role\": \"JOURNALIST\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://94.198.50.185:8031/api/users/registration",
+					"protocol": "http",
+					"host": [
+						"94",
+						"198",
+						"50",
+						"185"
+					],
+					"port": "8031",
+					"path": [
+						"api",
+						"users",
+						"registration"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://94.198.50.185:8031/api/auth/login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"login\": \"stepanyan.artur.1@mail.ru\",\r\n  \"password\": \"your_password_123\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://94.198.50.185:8031/api/auth/login",
+					"protocol": "http",
+					"host": [
+						"94",
+						"198",
+						"50",
+						"185"
+					],
+					"port": "8031",
+					"path": [
+						"api",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://94.198.50.185:8031/api/users/current/get",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzM4NCJ9.eyJ1c2VyIjoiM2I4Mjc0MTctYWU1NS00OTQ2LWJhZTItNDY2MzMwMjBkMTQ3IiwiY2xhaW1zIjpbIkpPVVJOQUxJU1QiXSwiY3JlYXRlRGF0ZSI6IjIwMjUtMTItMTZUMDM6NTU6MDcuNTU2KzAwOjAwIiwiZXhwaXJhdGlvbkRhdGUiOiIyMDI1LTEyLTE2VDA0OjExOjQ3LjU1OCswMDowMCJ9.gKhJoVJbRB3YBjwCgCEefC-hIDO5h9ajb_u8s4BI2VXblTSomy4OIDLwMV_OqHcj",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://94.198.50.185:8031/api/users/current/get",
+					"protocol": "http",
+					"host": [
+						"94",
+						"198",
+						"50",
+						"185"
+					],
+					"port": "8031",
+					"path": [
+						"api",
+						"users",
+						"current",
+						"get"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
